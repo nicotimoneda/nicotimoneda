@@ -17,7 +17,8 @@
 ### What I'm doing right now
 
 - 🛠️ **AI Developer** at **NTT Data**, working on LLM orchestration and tool-use patterns for real enterprise workflows
-- 🎓 **BSc in Data Science & AI** at **Universidad Alfonso X el Sabio (UAX)** — thesis submitted, graduating June 2026
+- ⚽ Just shipped [**PitchIQ**](https://github.com/nicotimoneda/pitchiq), an AI scouting analyst that can't invent a number
+- 🎓 **BSc in Data Science & AI** from **Universidad Alfonso X el Sabio (UAX)**, class of 2026
 - ✍️ Writing about ML engineering on [**Substack**](https://nicotimoneda.substack.com) — honest validation, negative results included
 - 🔎 Looking for **full-time ML Engineer / AI Developer roles**, remote or hybrid out of Madrid
 
@@ -30,26 +31,35 @@
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
-**Generative AI & LLMs:** LangChain · LangGraph · Multi-Agent Systems · RAG · Gemini 2.0 Flash · OpenAI API
+**Generative AI & LLMs:** LangChain · LangGraph · Multi-Agent Systems · RAG · Grounding & citation verification · Claude API · Gemini 2.0 Flash · OpenAI API
 **Deep Learning:** PyTorch · TensorFlow · WGAN-GP · LSTMs · CNNs · Transformers
 **Classical ML:** Scikit-learn · XGBoost · Random Forest · Logistic Regression · K-Means · KNN · Ensemble Methods
-**Engineering:** Python · SQL · Docker · GitHub Actions · uv · Streamlit · Git
+**Engineering:** Python · SQL · FastAPI · Docker · GitHub Actions · pytest · Playwright · uv · Streamlit · Git
 
 ---
 
 ### Things I've built
+
+#### ⚽ [PitchIQ](https://github.com/nicotimoneda/pitchiq) · *LLM Agent with Verified Figures*
+An AI scouting analyst that writes the pre-match report a coach reads, and **can't invent a number**. Python turns StatsBomb events into ~85 facts per team; the LLM (Claude) cites them by key, the code inserts the values, and a **LangGraph** verifier sends back any draft with an unknown key or a hand-typed figure. **977/977 figures backed by the data** in the published reports, and goals match Understat on 1,621/1,621 matches. The honest part: a 7B local model had every number rejected but still claimed Leverkusen got relegated. Checks catch numbers, not claims, so the app always shows the draft next to the report.
+`LangGraph` · `Claude` · `FastAPI` · `Playwright` · `StatsBomb`
+
+<a href="https://github.com/nicotimoneda/pitchiq"><img src="https://raw.githubusercontent.com/nicotimoneda/pitchiq/main/assets/app/en_report.png" width="720" alt="PitchIQ: AI scouting report for Bayer Leverkusen 2023/24 with every figure verified"/></a>
 
 #### 🎓 [TFG_MultiAgente](https://github.com/nicotimoneda/TFG_MultiAgente) · *Final-Year Thesis*
 Controlled experiment on whether **multi-agent LLM pipelines** actually beat a single model at code generation. 1,476 runs on HumanEval, paired McNemar tests, full cost accounting. Finding: the single-model baseline wins — **80% vs 58% pass@1 at 1/40th the token cost**. The hard part isn't the agents — it's having the rigour to report that they didn't help.
