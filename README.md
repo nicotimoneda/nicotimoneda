@@ -25,16 +25,16 @@
 
 ### Experience
 
-**Mid AI Engineer · Capitole** · *Dec 2026 – present*
+**Mid AI Engineer · Capitole** · *Dec 2026 – present*  
 Generative AI engineering for a banking client: agentic solutions on Google Cloud with Google ADK and Gemini models served through Vertex AI.
 
-**Junior AI Engineer · NTT DATA** · *Jun – Dec 2026*
+**Junior AI Engineer · NTT DATA** · *Jun – Dec 2026*  
 Optimised a multi-agent RAG support assistant in production:
 - Cut fixed per-call LLM overhead by **98.6%** (~11,000 → 158 tokens), per-call latency by up to 27% and input tokens per query by ~80%
 - Improved retrieval accuracy **4.8×** (recall@6 from 15% to 72.5%) with hybrid full-text + semantic search at ~50 ms per query
 - Added per-call cost and latency tracking, per-user rate limiting, prompt-injection safeguards and retries; grew the test suite to 153 tests
 
-**AI Developer Intern · NTT DATA** · *Mar – Jun 2026*
+**AI Developer Intern · NTT DATA** · *Mar – Jun 2026*  
 Multi-agent orchestration service (Python, FastAPI) that classifies, routes and resolves incidents; domain-segmented RAG over ~1,000 internal documents (time to find the right procedure: ~15 min → under 2 min); JIRA integration and an Elastic observability agent, deployed with Docker Compose and Nginx.
 
 **Education** · BSc in Data Science & AI, Universidad Alfonso X el Sabio (UAX), 2022–2026 · thesis graded 9/10
