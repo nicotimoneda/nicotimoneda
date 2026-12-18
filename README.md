@@ -16,7 +16,7 @@
 
 ### What I'm doing right now
 
-- 🛠️ **AI Developer** at **NTT Data**, working on LLM orchestration and tool-use patterns for real enterprise workflows
+- 🛠️ **Mid AI Engineer** at **Capitole**, building agentic AI on Google Cloud with **Google ADK**, **Gemini** and **Vertex AI** for a banking client (previously AI Engineer at NTT DATA: multi-agent RAG in production)
 - ⚽ Just shipped [**PitchIQ**](https://github.com/nicotimoneda/pitchiq), an AI scouting analyst that can't invent a number
 - 🎓 **BSc in Data Science & AI** from **Universidad Alfonso X el Sabio (UAX)**, class of 2026
 - ✍️ Writing about ML engineering on [**Substack**](https://nicotimoneda.substack.com) — honest validation, negative results included
@@ -46,7 +46,7 @@
   <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
-**Generative AI & LLMs:** LangChain · LangGraph · Multi-Agent Systems · RAG · Grounding & citation verification · Claude API · Gemini 2.0 Flash · OpenAI API
+**Generative AI & LLMs:** LangChain · LangGraph · Multi-Agent Systems · RAG · Grounding & citation verification · Google ADK · Vertex AI · Gemini · Claude API · OpenAI API
 **Deep Learning:** PyTorch · TensorFlow · WGAN-GP · LSTMs · CNNs · Transformers
 **Classical ML:** Scikit-learn · XGBoost · Random Forest · Logistic Regression · K-Means · KNN · Ensemble Methods
 **Engineering:** Python · SQL · FastAPI · Docker · GitHub Actions · pytest · Playwright · uv · Streamlit · Git
