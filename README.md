@@ -12,7 +12,7 @@ At NTT DATA I took a multi-agent support assistant in production and cut its fix
 
 I like the unglamorous part of AI engineering: the orchestrator that routes a request to the right agent, the retrieval that finds the one document that matters, the guardrails that stop a prompt injection, the prompt that shrinks from 11,000 tokens to 158. That's where agents stop being impressive and start being useful.
 
-I finished my BSc in Data Science & AI at UAX in 2026 and have been shipping LLM systems for enterprise clients since. Outside the terminal I play football in the Spanish regional leagues, which is why some of my side projects end up on a pitch.
+I finished my BSc in Data Science & AI at UAX in 2026 and have been shipping LLM systems for enterprise clients since.
 
 🔎 Open to **AI / ML Engineer** roles: remote from Spain, or relocating within Europe.
 
@@ -21,7 +21,6 @@ I finished my BSc in Data Science & AI at UAX in 2026 and have been shipping LLM
 ### Now
 
 - 🏦 **Capitole**: agentic AI for banking on Google Cloud (ADK · Gemini · Vertex AI)
-- 📚 Working through Stanford's LLM lectures (CME295, CS336, CS25) in my spare time
 
 ---
 
